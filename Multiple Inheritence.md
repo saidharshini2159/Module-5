@@ -59,3 +59,5 @@ Addition: 30
 Subtraction: 10
 Division: 2.0
 ```
+## Result
+Thus, the Python program to perform Addition, Subtraction, and Division using Multiple Inheritance was successfully written and executed.
