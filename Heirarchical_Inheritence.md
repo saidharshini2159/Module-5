@@ -92,3 +92,5 @@ Name: Ravi
 Age: 40
 Disease: Fever
 ```
+## Result
+Thus, the Python program to demonstrate Hierarchical Inheritance using Employee and Patient classes was successfully written and executed.
