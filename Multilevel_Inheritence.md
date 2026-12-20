@@ -74,3 +74,5 @@ Name: Arun
 Age: 25
 Location: Chennai
 ```
+## Result
+Thus, the Python program to demonstrate Multilevel Inheritance by getting and displaying a person's name, age, and location was successfully written and executed.
